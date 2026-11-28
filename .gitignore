@@ -1,0 +1,14 @@
+# File cấu hình chứa thông tin kết nối database
+config.php
+
+# File hệ thống
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File tạm
+*.log
+*.tmp
+
+# Thư mục Git
+.git/
